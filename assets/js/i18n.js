@@ -194,7 +194,9 @@
     'New Vehicle Blessing': 'నూతన వాహన ఆశీర్వచనం',
     'E-Hundi & Donations': 'ఈ-హుండీ & విరాళాలు',
     'Temple Trust Offerings': 'దేవస్థాన విరాళ సేవలు',
+    'View All Sevas': 'అన్ని సేవలు చూడండి',
     'View All Sevas & Schedules': 'అన్ని సేవలు & సమయాలు చూడండి',
+    'Contact Temple Office': 'దేవాలయ కార్యాలయాన్ని సంప్రదించండి',
     'Book Arjitha Seva': 'ఆర్జిత సేవ బుక్ చేయండి',
 
     /* Homepage Timings & Monthly Sevas */
