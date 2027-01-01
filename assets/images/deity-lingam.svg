@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480">
+  <defs>
+    <radialGradient id="creamAura" cx="50%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#ffe78c"/>
+      <stop offset="48%" stop-color="#fcd36c" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#fef2d8"/>
+    </radialGradient>
+    <linearGradient id="goldA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff6c0"/>
+      <stop offset="45%" stop-color="#f2b222"/>
+      <stop offset="100%" stop-color="#a36404"/>
+    </linearGradient>
+    <linearGradient id="lingamStone" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1f0d26"/>
+      <stop offset="45%" stop-color="#452154"/>
+      <stop offset="100%" stop-color="#180a1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="480" fill="url(#creamAura)"/>
+  <!-- Ornate Temple Arch -->
+  <path d="M40,420 L40,180 Q40,50 180,44 Q320,50 320,180 L320,420" fill="none" stroke="url(#goldA)" stroke-width="10"/>
+  <path d="M54,420 L54,182 Q54,66 180,60 Q306,66 306,182 L306,420" fill="none" stroke="#c82d64" stroke-width="3" stroke-dasharray="2 8"/>
+  <!-- Sacred Sunburst Halo -->
+  <circle cx="180" cy="200" r="98" fill="#ffb621" opacity="0.22"/>
+  <g transform="translate(180,200)" stroke="#d98e04" stroke-width="1.5" opacity="0.45">
+    <circle r="86" fill="none"/><circle r="68" fill="none"/>
+  </g>
+  <!-- Trishul & Damaru -->
+  <g transform="translate(180,150)" stroke="url(#goldA)" fill="none" stroke-linecap="round">
+    <line x1="0" y1="-84" x2="0" y2="120" stroke-width="7"/>
+    <path d="M-38,-46 Q-40,-4 0,-4 Q40,-4 38,-46" stroke-width="6"/>
+    <polygon points="0,-96 10,-72 0,-78 -10,-72" fill="url(#goldA)" stroke="none"/>
+    <polygon points="-38,-60 -30,-40 -38,-45 -46,-40" fill="url(#goldA)" stroke="none"/>
+    <polygon points="38,-60 46,-40 38,-45 30,-40" fill="url(#goldA)" stroke="none"/>
+    <!-- Damaru -->
+    <g transform="translate(18,-28) rotate(-20)">
+      <polygon points="0,0 18,-8 18,8" fill="#c82d64" stroke="#ffe589" stroke-width="1.5"/>
+      <polygon points="0,0 -18,-8 -18,8" fill="#c82d64" stroke="#ffe589" stroke-width="1.5"/>
+    </g>
+  </g>
+  <!-- Sacred Shiva Lingam -->
+  <g transform="translate(180,312)">
+    <!-- Peetham -->
+    <path d="M-112,38 L112,38 L124,62 L-124,62 Z" fill="url(#goldA)" stroke="#7a4704" stroke-width="2"/>
+    <path d="M-88,4 L88,4 Q118,4 126,22 L144,24 Q146,34 134,38 L-96,38 Q-108,32 -88,4 Z" fill="url(#lingamStone)" stroke="#ffc338" stroke-width="2.5"/>
+    <ellipse cx="0" cy="6" rx="58" ry="12" fill="#ffc338" opacity="0.85"/>
+    <!-- Main Lingam -->
+    <path d="M-46,8 L-46,-82 Q-46,-132 0,-132 Q46,-132 46,-82 L46,8 Z" fill="url(#lingamStone)" stroke="#ffd25a" stroke-width="2.5"/>
+    <!-- Bilva Leaves Crown -->
+    <g fill="#20823c" stroke="#135225" stroke-width="1">
+      <ellipse cx="-14" cy="-126" rx="11" ry="6" transform="rotate(-24 -14 -126)"/>
+      <ellipse cx="14" cy="-126" rx="11" ry="6" transform="rotate(24 14 -126)"/>
+      <ellipse cx="0" cy="-136" rx="7" ry="12"/>
+    </g>
+    <!-- Vibhuti Tripundra -->
+    <g stroke="#fff8eb" stroke-width="5.5" stroke-linecap="round">
+      <path d="M-28,-74 Q0,-66 28,-74"/>
+      <path d="M-31,-60 Q0,-52 31,-60"/>
+      <path d="M-28,-46 Q0,-38 28,-46"/>
+    </g>
+    <!-- Kumkum Bindu -->
+    <circle cx="0" cy="-60" r="9.5" fill="#df275a"/>
+    <circle cx="0" cy="-60" r="3.6" fill="#fff099"/>
+    <!-- Marigold & Jasmine Garland -->
+    <path d="M-45,-18 Q0,38 45,-18" fill="none" stroke="#fff8e0" stroke-width="13" stroke-dasharray="1 13" stroke-linecap="round"/>
+    <path d="M-38,-12 Q0,30 38,-12" fill="none" stroke="#ff9d14" stroke-width="9" stroke-dasharray="1 12" stroke-linecap="round"/>
+    <path d="M-32,-6 Q0,24 32,-6" fill="none" stroke="#df275a" stroke-width="5" stroke-dasharray="1 11" stroke-linecap="round"/>
+  </g>
+  <!-- Bottom Brass Lamps -->
+  <g transform="translate(82,390)">
+    <rect x="-5" y="-26" width="10" height="32" fill="url(#goldA)"/>
+    <ellipse cx="0" cy="-26" rx="18" ry="6" fill="#d98e04"/>
+    <path d="M0,-48 Q10,-35 0,-26 Q-10,-35 0,-48 Z" fill="#ff9500"/>
+    <path d="M0,-41 Q5,-33 0,-28 Q-5,-33 0,-41 Z" fill="#fff7b8"/>
+  </g>
+  <g transform="translate(278,390)">
+    <rect x="-5" y="-26" width="10" height="32" fill="url(#goldA)"/>
+    <ellipse cx="0" cy="-26" rx="18" ry="6" fill="#d98e04"/>
+    <path d="M0,-48 Q10,-35 0,-26 Q-10,-35 0,-48 Z" fill="#ff9500"/>
+    <path d="M0,-41 Q5,-33 0,-28 Q-5,-33 0,-41 Z" fill="#fff7b8"/>
+  </g>
+  <text x="180" y="446" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="13" font-weight="700" fill="#611c70" letter-spacing="1.5">SRI MALLANNA SWAMY</text>
+</svg>

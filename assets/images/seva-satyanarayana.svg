@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <radialGradient id="satBg" cx="50%" cy="44%" r="65%">
+      <stop offset="0%" stop-color="#f5a623"/>
+      <stop offset="52%" stop-color="#9e390e"/>
+      <stop offset="100%" stop-color="#4a112c"/>
+    </radialGradient>
+    <linearGradient id="sGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4b5"/>
+      <stop offset="50%" stop-color="#ffc338"/>
+      <stop offset="100%" stop-color="#9e6205"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#satBg)"/>
+  <circle cx="300" cy="215" r="145" fill="#fff099" opacity="0.18"/>
+  <!-- Sacred Purnima Full Moon Halo -->
+  <circle cx="300" cy="118" r="46" fill="#fff9d6" opacity="0.9"/>
+  <circle cx="300" cy="118" r="58" fill="none" stroke="#ffd859" stroke-width="2" stroke-dasharray="4 6"/>
+  <!-- Central Satyanarayana Kalasham on Peetham -->
+  <g transform="translate(300,295)">
+    <rect x="-128" y="34" width="256" height="24" rx="5" fill="#6b1742" stroke="#ffd25a" stroke-width="2.5"/>
+    <!-- Sacred Mango Leaves -->
+    <g fill="#1d853a" stroke="#0d4a1e" stroke-width="1.5">
+      <ellipse cx="-42" cy="-76" rx="16" ry="38" transform="rotate(-48 -42 -76)"/>
+      <ellipse cx="-18" cy="-86" rx="15" ry="38" transform="rotate(-22 -18 -86)"/>
+      <ellipse cx="18" cy="-86" rx="15" ry="38" transform="rotate(22 18 -86)"/>
+      <ellipse cx="42" cy="-76" rx="16" ry="38" transform="rotate(48 42 -76)"/>
+    </g>
+    <!-- Coconut -->
+    <circle cx="0" cy="-98" r="28" fill="#854a15" stroke="#472405" stroke-width="2"/>
+    <circle cx="0" cy="-102" r="5" fill="#df275a"/>
+    <circle cx="0" cy="-102" r="2" fill="#ffe57f"/>
+    <!-- Brass Kalasham Pot -->
+    <path d="M-46,34 Q-78,-14 -42,-58 L42,-58 Q78,-14 46,34 Z" fill="url(#sGold)" stroke="#6e4103" stroke-width="2.5"/>
+    <!-- Red Sacred Thread Swastika Accent -->
+    <path d="M-42,-42 Q0,-22 42,-42" fill="none" stroke="#df275a" stroke-width="6"/>
+    <circle cx="0" cy="-8" r="14" fill="none" stroke="#df275a" stroke-width="3"/>
+    <circle cx="0" cy="-8" r="5" fill="#df275a"/>
+    <!-- Flowers around base -->
+    <circle cx="-88" cy="24" r="12" fill="#ffd859"/><circle cx="-68" cy="30" r="10" fill="#df275a"/>
+    <circle cx="68" cy="30" r="10" fill="#df275a"/><circle cx="88" cy="24" r="12" fill="#ffd859"/>
+  </g>
+  <!-- Flanking Brass Diyas -->
+  <g transform="translate(120,330)">
+    <ellipse cx="0" cy="0" rx="28" ry="8" fill="url(#sGold)"/>
+    <path d="M0,-34 Q14,-14 0,0 Q-14,-14 0,-34 Z" fill="#ff9500"/>
+    <path d="M0,-22 Q6,-12 0,-2 Q-6,-12 0,-22 Z" fill="#fff7be"/>
+  </g>
+  <g transform="translate(480,330)">
+    <ellipse cx="0" cy="0" rx="28" ry="8" fill="url(#sGold)"/>
+    <path d="M0,-34 Q14,-14 0,0 Q-14,-14 0,-34 Z" fill="#ff9500"/>
+    <path d="M0,-22 Q6,-12 0,-2 Q-6,-12 0,-22 Z" fill="#fff7be"/>
+  </g>
+</svg>

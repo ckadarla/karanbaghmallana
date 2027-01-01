@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 720" width="1400" height="720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="kalBgG" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="38%" stop-color="#b41a2d"/>
+      <stop offset="76%" stop-color="#6b0d2f"/>
+      <stop offset="100%" stop-color="#3a061c"/>
+    </radialGradient>
+    <radialGradient id="kalSun" cx="50%" cy="45%" r="34%">
+      <stop offset="0%" stop-color="#fff9c4" stop-opacity="0.92"/>
+      <stop offset="45%" stop-color="#ffc338" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffc338" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldK" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff6bd"/>
+      <stop offset="50%" stop-color="#ffc338"/>
+      <stop offset="100%" stop-color="#a66905"/>
+    </linearGradient>
+    <linearGradient id="emeraldBand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07421c"/>
+      <stop offset="50%" stop-color="#0f6e30"/>
+      <stop offset="100%" stop-color="#07421c"/>
+    </linearGradient>
+  </defs>
+  <!-- Royal Crimson & Gold Festive Backdrop -->
+  <rect width="1400" height="720" fill="url(#kalBgG)"/>
+  <circle cx="700" cy="340" r="340" fill="url(#kalSun)"/>
+  <!-- Radiant Temple Mandala Arch (echoing PDF Cover) -->
+  <g transform="translate(700,360)" fill="none" stroke="#ffd859" stroke-opacity="0.32" stroke-width="3">
+    <circle r="295"/><circle r="255" stroke-dasharray="6 10"/><circle r="210"/>
+  </g>
+  <!-- Overhead Marigold & Mango Leaf Toranam -->
+  <path d="M0,38 Q175,132 350,38 Q525,132 700,38 Q875,132 1050,38 Q1225,132 1400,38" fill="none" stroke="#ffcf38" stroke-width="24" stroke-dasharray="2 24" stroke-linecap="round"/>
+  <path d="M0,44 Q175,138 350,44 Q525,138 700,44 Q875,138 1050,44 Q1225,138 1400,44" fill="none" stroke="#df275a" stroke-width="11" stroke-dasharray="2 24" stroke-dashoffset="12" stroke-linecap="round"/>
+  <!-- Sacred Golden Prabhavali Arch -->
+  <g transform="translate(700,380)">
+    <path d="M-280,170 L-280,-60 Q-280,-255 0,-275 Q280,-255 280,-60 L280,170" fill="none" stroke="url(#goldK)" stroke-width="14"/>
+    <path d="M-256,170 L-256,-56 Q-256,-228 0,-248 Q256,-228 256,-56 L256,170" fill="none" stroke="#ff8c00" stroke-width="7" stroke-dasharray="2 18" stroke-linecap="round"/>
+    <!-- Left Deity Shrine Silhouette (Sri Balijamedaladevi) -->
+    <g transform="translate(-155,70)">
+      <ellipse cx="0" cy="70" rx="54" ry="18" fill="#8f1232" stroke="#ffd859" stroke-width="2"/>
+      <path d="M-38,68 Q-36,-10 0,-36 Q36,-10 38,68 Z" fill="#b81d38" stroke="#ffd25a" stroke-width="2"/>
+      <circle cx="0" cy="-54" r="22" fill="#f7c873" stroke="#b37406" stroke-width="2"/>
+      <path d="M-16,-68 L0,-116 L16,-68 Z" fill="url(#goldK)" stroke="#704204" stroke-width="1.5"/>
+      <circle cx="0" cy="-54" r="3" fill="#df275a"/>
+      <path d="M-22,-18 Q0,24 22,-18" fill="none" stroke="#fff7d6" stroke-width="8" stroke-dasharray="1 10" stroke-linecap="round"/>
+    </g>
+    <!-- Right Deity Shrine Silhouette (Sri Gollaketamma) -->
+    <g transform="translate(155,70)">
+      <ellipse cx="0" cy="70" rx="54" ry="18" fill="#0f6e30" stroke="#ffd859" stroke-width="2"/>
+      <path d="M-38,68 Q-36,-10 0,-36 Q36,-10 38,68 Z" fill="#511a7a" stroke="#ffd25a" stroke-width="2"/>
+      <circle cx="0" cy="-54" r="22" fill="#f7c873" stroke="#b37406" stroke-width="2"/>
+      <path d="M-16,-68 L0,-116 L16,-68 Z" fill="url(#goldK)" stroke="#704204" stroke-width="1.5"/>
+      <circle cx="0" cy="-54" r="3" fill="#df275a"/>
+      <path d="M-22,-18 Q0,24 22,-18" fill="none" stroke="#ffcf38" stroke-width="8" stroke-dasharray="1 10" stroke-linecap="round"/>
+    </g>
+    <!-- Central Mallanna Swamy (Grand Turmeric-Gold Throne & Trishul) -->
+    <g transform="translate(0,48)">
+      <!-- Trishul Behind -->
+      <g stroke="url(#goldK)" stroke-width="7" fill="none" stroke-linecap="round">
+        <line x1="92" y1="-150" x2="92" y2="85"/>
+        <path d="M62,-104 Q62,-62 92,-62 Q122,-62 122,-104"/>
+      </g>
+      <polygon points="92,-165 103,-132 92,-140 81,-132" fill="url(#goldK)"/>
+      <!-- Base Throne -->
+      <path d="M-86,102 L86,102 L102,130 L-102,130 Z" fill="url(#goldK)" stroke="#704204" stroke-width="2"/>
+      <path d="M-64,102 Q-60,-28 0,-60 Q60,-28 64,102 Z" fill="#e65c00" stroke="#ffe589" stroke-width="3"/>
+      <!-- Sacred Garland & Turmeric Crown -->
+      <circle cx="0" cy="-86" r="36" fill="#ffc83b" stroke="#9e6205" stroke-width="2.5"/>
+      <!-- Grand Gold Crown -->
+      <path d="M-28,-108 L0,-182 L28,-108 Z" fill="url(#goldK)" stroke="#704204" stroke-width="2"/>
+      <!-- Tripundra & Kumkum -->
+      <g stroke="#fff8e8" stroke-width="4" stroke-linecap="round">
+        <path d="M-16,-94 Q0,-89 16,-94"/>
+        <path d="M-18,-86 Q0,-81 18,-86"/>
+      </g>
+      <circle cx="0" cy="-86" r="6" fill="#df275a"/>
+      <!-- Grand Jasmine & Marigold Garland -->
+      <path d="M-44,-34 Q0,64 44,-34" fill="none" stroke="#fff8e0" stroke-width="16" stroke-dasharray="2 15" stroke-linecap="round"/>
+      <path d="M-36,-28 Q0,54 36,-28" fill="none" stroke="#df275a" stroke-width="9" stroke-dasharray="2 14" stroke-linecap="round"/>
+    </g>
+    <!-- Foreground Bowls of Turmeric (Pasupu) & Kumkum (just like PDF Cover!) -->
+    <g transform="translate(-145,172)">
+      <path d="M-54,0 L54,0 Q44,28 0,28 Q-44,28 -54,0 Z" fill="url(#goldK)" stroke="#704204" stroke-width="2"/>
+      <path d="M-48,0 Q0,-42 48,0 Z" fill="#ffc800"/>
+    </g>
+    <g transform="translate(145,172)">
+      <path d="M-54,0 L54,0 Q44,28 0,28 Q-44,28 -54,0 Z" fill="url(#goldK)" stroke="#704204" stroke-width="2"/>
+      <path d="M-48,0 Q0,-42 48,0 Z" fill="#c90f32"/>
+    </g>
+    <!-- Flanking Brass Standing Lamps -->
+    <g transform="translate(-265,120)">
+      <rect x="-7" y="-85" width="14" height="100" fill="url(#goldK)"/>
+      <ellipse cx="0" cy="-85" rx="30" ry="8" fill="#e69d0e"/>
+      <path d="M0,-130 Q16,-104 0,-85 Q-16,-104 0,-130 Z" fill="#ffcf38"/>
+      <path d="M0,-118 Q8,-102 0,-91 Q-8,-102 0,-118 Z" fill="#fffde0"/>
+    </g>
+    <g transform="translate(265,120)">
+      <rect x="-7" y="-85" width="14" height="100" fill="url(#goldK)"/>
+      <ellipse cx="0" cy="-85" rx="30" ry="8" fill="#e69d0e"/>
+      <path d="M0,-130 Q16,-104 0,-85 Q-16,-104 0,-130 Z" fill="#ffcf38"/>
+      <path d="M0,-118 Q8,-102 0,-91 Q-8,-102 0,-118 Z" fill="#fffde0"/>
+    </g>
+  </g>
+  <!-- Bottom Emerald Ceremonial Strip echoing PDF -->
+  <rect x="0" y="610" width="1400" height="110" fill="url(#emeraldBand)"/>
+  <rect x="0" y="610" width="1400" height="6" fill="#ffc338"/>
+</svg>

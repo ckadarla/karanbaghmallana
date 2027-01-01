@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 720" width="1400" height="720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="festSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3a0a45"/>
+      <stop offset="45%" stop-color="#7c1d63"/>
+      <stop offset="78%" stop-color="#e36d0e"/>
+      <stop offset="100%" stop-color="#ffc338"/>
+    </linearGradient>
+    <radialGradient id="fireGlow" cx="50%" cy="68%" r="42%">
+      <stop offset="0%" stop-color="#fff4aa" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#ff8c00" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ff5500" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="720" fill="url(#festSky)"/>
+  <circle cx="700" cy="490" r="390" fill="url(#fireGlow)"/>
+  <!-- Celebratory Hanging Marigold Garlands -->
+  <path d="M0,70 Q175,180 350,70 Q525,180 700,70 Q875,180 1050,70 Q1225,180 1400,70" fill="none" stroke="#ffcf38" stroke-width="18" stroke-dasharray="2 20" stroke-linecap="round"/>
+  <path d="M0,70 Q175,180 350,70 Q525,180 700,70 Q875,180 1050,70 Q1225,180 1400,70" fill="none" stroke="#df275a" stroke-width="8" stroke-dasharray="2 20" stroke-dashoffset="10" stroke-linecap="round"/>
+  <!-- Sacred Golden Flags (Jatara) -->
+  <g>
+    <line x1="250" y1="220" x2="250" y2="590" stroke="#ffd666" stroke-width="6"/>
+    <polygon points="250,224 345,256 250,288" fill="#fc950c" stroke="#ffe589" stroke-width="2"/>
+    <line x1="1150" y1="220" x2="1150" y2="590" stroke="#ffd666" stroke-width="6"/>
+    <polygon points="1150,224 1055,256 1150,288" fill="#fc950c" stroke="#ffe589" stroke-width="2"/>
+  </g>
+  <!-- Sacred Agni / Homam / Agnigundam Glow -->
+  <g transform="translate(700,530)">
+    <polygon points="-210,30 210,30 260,90 -260,90" fill="#5e2107" stroke="#ffc338" stroke-width="3"/>
+    <polygon points="-160,12 160,12 200,34 -200,34" fill="#a8360b" stroke="#ffd859" stroke-width="2"/>
+    <!-- Sacred Flames -->
+    <path d="M-90,12 Q-65,-95 -30,-30 Q0,-175 38,-40 Q68,-110 95,12 Z" fill="#ff7300"/>
+    <path d="M-58,12 Q-35,-70 -10,-28 Q6,-126 30,-30 Q48,-72 62,12 Z" fill="#ffc338"/>
+    <path d="M-26,12 Q0,-78 26,12 Z" fill="#fff7b8"/>
+  </g>
+  <!-- Stylized Devotees & Temple Silhoutte Band -->
+  <rect x="0" y="618" width="1400" height="102" fill="#2c0b2e"/>
+  <rect x="0" y="618" width="1400" height="6" fill="#ffc338"/>
+  <!-- Rangoli Pattern Hint -->
+  <g transform="translate(700,668)" fill="none" stroke="#fff4c4" stroke-opacity="0.55" stroke-width="2">
+    <ellipse rx="140" ry="26"/><ellipse rx="95" ry="18"/><ellipse rx="50" ry="10"/>
+  </g>
+  <!-- Traditional Kalashas Flanking -->
+  <g transform="translate(430,570)">
+    <path d="M-26,48 Q-40,12 -18,-10 L18,-10 Q40,12 26,48 Z" fill="#f0a818" stroke="#6b3b04" stroke-width="2"/>
+    <ellipse cx="0" cy="-12" rx="22" ry="6" fill="#1d853a"/>
+    <circle cx="0" cy="-24" r="14" fill="#7c4610"/>
+  </g>
+  <g transform="translate(970,570)">
+    <path d="M-26,48 Q-40,12 -18,-10 L18,-10 Q40,12 26,48 Z" fill="#f0a818" stroke="#6b3b04" stroke-width="2"/>
+    <ellipse cx="0" cy="-12" rx="22" ry="6" fill="#1d853a"/>
+    <circle cx="0" cy="-24" r="14" fill="#7c4610"/>
+  </g>
+  <!-- Subtle Top Crest Text Ornament -->
+  <g transform="translate(700,210)" text-anchor="middle">
+    <path d="M-190,0 L190,0" stroke="#ffd86b" stroke-width="2" opacity="0.5"/>
+    <circle cx="0" cy="0" r="8" fill="#ffc338"/>
+    <text y="-22" font-family="Cinzel, Georgia, serif" font-size="24" font-weight="700" fill="#fff2b5" letter-spacing="4">OM SHRI MALLANNA NAMAH</text>
+  </g>
+</svg>

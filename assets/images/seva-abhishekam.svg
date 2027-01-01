@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <defs>
+    <radialGradient id="abBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#8b1e49"/>
+      <stop offset="55%" stop-color="#4e115a"/>
+      <stop offset="100%" stop-color="#28072f"/>
+    </radialGradient>
+    <linearGradient id="brass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff099"/>
+      <stop offset="50%" stop-color="#f2a918"/>
+      <stop offset="100%" stop-color="#8f5804"/>
+    </linearGradient>
+    <linearGradient id="milkStream" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#ffeab3" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#abBg)"/>
+  <circle cx="300" cy="240" r="165" fill="#ffc338" opacity="0.16"/>
+  <!-- Overhead Brass Abhishekapatra (Milk Pot) -->
+  <g transform="translate(300,90)">
+    <line x1="-18" y1="-90" x2="-12" y2="-16" stroke="url(#brass)" stroke-width="4"/>
+    <line x1="18" y1="-90" x2="12" y2="-16" stroke="url(#brass)" stroke-width="4"/>
+    <path d="M-38,-14 Q-48,24 0,34 Q48,24 38,-14 Z" fill="url(#brass)" stroke="#704204" stroke-width="2"/>
+    <ellipse cx="0" cy="-14" rx="38" ry="10" fill="#ffd966"/>
+    <!-- Pouring sacred milk stream -->
+    <path d="M-5,32 Q0,115 -3,158 L4,158 Q6,115 5,32 Z" fill="url(#milkStream)"/>
+    <!-- Milk splash -->
+    <ellipse cx="0" cy="158" rx="34" ry="8" fill="#fffdf5" opacity="0.9"/>
+  </g>
+  <!-- Sacred Lingam -->
+  <g transform="translate(300,312)">
+    <path d="M-126,48 L126,48 L142,74 L-142,74 Z" fill="url(#brass)"/>
+    <path d="M-104,12 L104,12 Q132,12 142,30 L166,34 Q168,46 152,50 L-112,50 Q-128,44 -104,12 Z" fill="#23102b" stroke="#ffc338" stroke-width="3"/>
+    <path d="M-54,16 L-54,-56 Q-54,-104 0,-104 Q54,-104 54,-56 L54,16 Z" fill="#24102b" stroke="#ffc338" stroke-width="3"/>
+    <!-- Milk coating over top -->
+    <path d="M-52,-52 Q-52,-102 0,-102 Q52,-102 52,-52 Q26,-36 0,-46 Q-26,-34 -52,-52 Z" fill="#fffdf2" opacity="0.88"/>
+    <!-- Bilva & Flowers around base -->
+    <circle cx="-64" cy="10" r="10" fill="#ff9d14"/><circle cx="-46" cy="14" r="9" fill="#df275a"/>
+    <circle cx="48" cy="12" r="10" fill="#ffcf38"/><circle cx="66" cy="8" r="9" fill="#ff9d14"/>
+    <ellipse cx="-18" cy="14" rx="14" ry="6" fill="#248a3e"/>
+    <ellipse cx="18" cy="14" rx="14" ry="6" fill="#248a3e"/>
+  </g>
+  <!-- Lamps -->
+  <g transform="translate(105,360)">
+    <ellipse cx="0" cy="0" rx="28" ry="8" fill="url(#brass)"/>
+    <path d="M0,-32 Q12,-14 0,0 Q-12,-14 0,-32 Z" fill="#ffae00"/>
+    <path d="M0,-22 Q6,-12 0,-2 Q-6,-12 0,-22 Z" fill="#fff7be"/>
+  </g>
+  <g transform="translate(495,360)">
+    <ellipse cx="0" cy="0" rx="28" ry="8" fill="url(#brass)"/>
+    <path d="M0,-32 Q12,-14 0,0 Q-12,-14 0,-32 Z" fill="#ffae00"/>
+    <path d="M0,-22 Q6,-12 0,-2 Q-6,-12 0,-22 Z" fill="#fff7be"/>
+  </g>
+</svg>

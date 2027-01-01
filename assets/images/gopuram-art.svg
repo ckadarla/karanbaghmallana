@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 480" width="360" height="480">
+  <defs>
+    <linearGradient id="gSky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f9e6ba"/>
+      <stop offset="55%" stop-color="#fef2d8"/>
+      <stop offset="100%" stop-color="#fae0ad"/>
+    </linearGradient>
+    <linearGradient id="gopGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b8760b"/>
+      <stop offset="35%" stop-color="#ffd25a"/>
+      <stop offset="68%" stop-color="#e59e16"/>
+      <stop offset="100%" stop-color="#8c5404"/>
+    </linearGradient>
+    <linearGradient id="stoneWall" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8f5b28"/>
+      <stop offset="50%" stop-color="#cfa05a"/>
+      <stop offset="100%" stop-color="#704218"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="480" fill="url(#gSky)"/>
+  <!-- Radiant Sun Disc behind Kalasam -->
+  <circle cx="180" cy="118" r="78" fill="#ffb621" opacity="0.26"/>
+  <circle cx="180" cy="118" r="54" fill="#ffc338" opacity="0.32"/>
+  <!-- Temple Gopuram Silhouette -->
+  <g transform="translate(180,0)">
+    <!-- Base Sanctuary -->
+    <rect x="-126" y="346" width="252" height="72" fill="url(#stoneWall)" stroke="#5c340b" stroke-width="2"/>
+    <path d="M-36,418 L-36,364 Q0,336 36,364 L36,418 Z" fill="#4e1658" stroke="#ffd25a" stroke-width="2"/>
+    <path d="M-24,418 L-24,370 Q0,349 24,370 L24,418 Z" fill="#2e0a34"/>
+    <ellipse cx="0" cy="404" rx="14" ry="4" fill="#ffd25a"/>
+    <path d="M-6,404 L-6,388 Q0,378 6,388 L6,404 Z" fill="#ffe999"/>
+    <!-- Tier 1 -->
+    <polygon points="-112,346 112,346 98,290 -98,290" fill="url(#gopGold)" stroke="#6b3e06" stroke-width="2"/>
+    <g fill="#6b1d45">
+      <rect x="-82" y="306" width="16" height="28" rx="8"/><rect x="-48" y="306" width="16" height="28" rx="8"/>
+      <rect x="-10" y="302" width="20" height="32" rx="10"/><rect x="32" y="306" width="16" height="28" rx="8"/>
+      <rect x="66" y="306" width="16" height="28" rx="8"/>
+    </g>
+    <!-- Tier 2 -->
+    <polygon points="-92,290 92,290 78,236 -78,236" fill="url(#gopGold)" stroke="#6b3e06" stroke-width="2"/>
+    <g fill="#531463">
+      <rect x="-60" y="252" width="14" height="26" rx="7"/><rect x="-26" y="252" width="14" height="26" rx="7"/>
+      <rect x="12" y="252" width="14" height="26" rx="7"/><rect x="46" y="252" width="14" height="26" rx="7"/>
+    </g>
+    <!-- Tier 3 -->
+    <polygon points="-72,236 72,236 58,186 -58,186" fill="url(#gopGold)" stroke="#6b3e06" stroke-width="2"/>
+    <g fill="#8f1232">
+      <rect x="-42" y="200" width="14" height="24" rx="7"/><rect x="-7" y="196" width="14" height="28" rx="7"/>
+      <rect x="28" y="200" width="14" height="24" rx="7"/>
+    </g>
+    <!-- Tier 4 -->
+    <polygon points="-52,186 52,186 40,144 -40,144" fill="url(#gopGold)" stroke="#6b3e06" stroke-width="2"/>
+    <rect x="-8" y="154" width="16" height="22" rx="8" fill="#531463"/>
+    <!-- Curved Shikhara Dome -->
+    <path d="M-44,144 Q-44,96 0,96 Q44,96 44,144 Z" fill="url(#gopGold)" stroke="#6b3e06" stroke-width="2"/>
+    <path d="M-16,144 Q0,112 16,144 Z" fill="#8f1232" stroke="#ffe589" stroke-width="1.5"/>
+    <!-- Kalasams -->
+    <g fill="#fff099" stroke="#996106" stroke-width="1.2">
+      <circle cx="-26" cy="92" r="4.5"/><polygon points="-26,77 -23,88 -29,88"/>
+      <circle cx="0" cy="82" r="6.5"/><polygon points="0,58 5,77 -5,77"/>
+      <circle cx="26" cy="92" r="4.5"/><polygon points="26,77 29,88 23,88"/>
+    </g>
+    <!-- Tiny Trishul Finial -->
+    <g stroke="#b36d04" stroke-width="2" fill="none">
+      <line x1="0" y1="36" x2="0" y2="58"/>
+      <path d="M-8,44 Q-8,52 0,52 Q8,52 8,44"/>
+    </g>
+  </g>
+  <!-- Stepped Base Plinth -->
+  <rect x="26" y="416" width="308" height="10" rx="2" fill="#8f5b28"/>
+  <rect x="14" y="426" width="332" height="10" rx="2" fill="#611c70"/>
+  <!-- Corner Decorative Palms / Foliage Hint -->
+  <g fill="#2e6b35" opacity="0.82">
+    <circle cx="42" cy="402" r="18"/><circle cx="62" cy="410" r="14"/>
+    <circle cx="318" cy="402" r="18"/><circle cx="298" cy="410" r="14"/>
+  </g>
+  <text x="180" y="458" text-anchor="middle" font-family="Cinzel, Georgia, serif" font-size="13" font-weight="700" fill="#611c70" letter-spacing="1.4">VIMANA GOPURAM</text>
+</svg>

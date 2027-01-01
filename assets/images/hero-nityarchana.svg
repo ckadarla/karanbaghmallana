@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 720" width="1400" height="720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="nityaBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a3f1d"/>
+      <stop offset="48%" stop-color="#0f6b2e"/>
+      <stop offset="82%" stop-color="#b56506"/>
+      <stop offset="100%" stop-color="#5c1747"/>
+    </linearGradient>
+    <radialGradient id="nGlow" cx="50%" cy="46%" r="42%">
+      <stop offset="0%" stop-color="#fff4b0" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#ffc338" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffc338" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gBar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff4b5"/>
+      <stop offset="50%" stop-color="#ffc338"/>
+      <stop offset="100%" stop-color="#9e6205"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="720" fill="url(#nityaBg)"/>
+  <circle cx="700" cy="340" r="340" fill="url(#nGlow)"/>
+  <!-- Hanging Jasmine & Marigold Toranam -->
+  <path d="M0,42 Q175,118 350,42 Q525,118 700,42 Q875,118 1050,42 Q1225,118 1400,42" fill="none" stroke="#ffcf38" stroke-width="20" stroke-dasharray="2 22" stroke-linecap="round"/>
+  <path d="M0,46 Q175,122 350,46 Q525,122 700,46 Q875,122 1050,46 Q1225,122 1400,46" fill="none" stroke="#fff9e2" stroke-width="10" stroke-dasharray="2 22" stroke-dashoffset="11" stroke-linecap="round"/>
+  <!-- Sacred Golden Kalasham flanked by Lamps -->
+  <g transform="translate(700,375)">
+    <ellipse cx="0" cy="145" rx="220" ry="30" fill="#461052" stroke="#ffc338" stroke-width="3"/>
+    <!-- Bilva & Mango Leaves -->
+    <g fill="#269e47" stroke="#0b471b" stroke-width="2">
+      <ellipse cx="-66" cy="-78" rx="22" ry="62" transform="rotate(-48 -66 -78)"/>
+      <ellipse cx="-26" cy="-94" rx="20" ry="60" transform="rotate(-22 -26 -94)"/>
+      <ellipse cx="26" cy="-94" rx="20" ry="60" transform="rotate(22 26 -94)"/>
+      <ellipse cx="66" cy="-78" rx="22" ry="62" transform="rotate(48 66 -78)"/>
+    </g>
+    <!-- Coconut -->
+    <circle cx="0" cy="-118" r="44" fill="#824612" stroke="#452204" stroke-width="3"/>
+    <circle cx="0" cy="-120" r="9" fill="#df275a"/>
+    <circle cx="0" cy="-120" r="3.5" fill="#fff099"/>
+    <!-- Giant Golden Kalasham -->
+    <path d="M-74,128 Q-128,44 -68,-44 L68,-44 Q128,44 74,128 Z" fill="url(#gBar)" stroke="#704204" stroke-width="4"/>
+    <path d="M-72,-14 Q0,20 72,-14" fill="none" stroke="#df275a" stroke-width="10"/>
+    <!-- Central Shiva Lingam Emblem -->
+    <circle cx="0" cy="48" r="38" fill="#4d1258" stroke="#ffe589" stroke-width="3"/>
+    <path d="M-12,64 L-12,38 Q-12,26 0,26 Q12,26 12,38 L12,64 Z" fill="#fff6d6"/>
+    <rect x="-22" y="60" width="44" height="8" rx="3" fill="#ffc338"/>
+  </g>
+  <!-- Flanking Deepams -->
+  <g transform="translate(330,490)">
+    <rect x="-9" y="-95" width="18" height="110" fill="url(#gBar)"/>
+    <ellipse cx="0" cy="-95" rx="36" ry="10" fill="#e69d0e"/>
+    <path d="M0,-148 Q20,-118 0,-95 Q-20,-118 0,-148 Z" fill="#ffcf38"/>
+    <path d="M0,-134 Q10,-116 0,-102 Q-10,-116 0,-134 Z" fill="#fffde0"/>
+  </g>
+  <g transform="translate(1070,490)">
+    <rect x="-9" y="-95" width="18" height="110" fill="url(#gBar)"/>
+    <ellipse cx="0" cy="-95" rx="36" ry="10" fill="#e69d0e"/>
+    <path d="M0,-148 Q20,-118 0,-95 Q-20,-118 0,-148 Z" fill="#ffcf38"/>
+    <path d="M0,-134 Q10,-116 0,-102 Q-10,-116 0,-134 Z" fill="#fffde0"/>
+  </g>
+  <rect x="0" y="612" width="1400" height="108" fill="#3a0a45"/>
+  <rect x="0" y="612" width="1400" height="6" fill="#ffc338"/>
+</svg>

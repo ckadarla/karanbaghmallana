@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Seva Bookings | Sri Karanbagh Mallanna Swamy Devasthanam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Gidugu&family=Open+Sans:wght@400;600;700&family=Ponnala&family=Ramabhadra&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="gold-top-strip"></div>
+  <header class="top-header">
+    <div class="container">
+      <div class="header-grid">
+        <div class="header-badges-left">
+          <div class="emblem-circle"><img src="assets/images/emblem-telangana.svg" alt="Telangana Heritage Emblem"></div>
+          <div class="emblem-circle dark-bg"><img src="assets/images/emblem-crest.svg" alt="Mallanna Swamy Crest"></div>
+        </div>
+        <div class="header-title-block">
+          <div class="header-title-en">Sri Karanbagh Mallanna Swamy Devasthanam</div>
+          <div class="header-title-te" lang="te">శ్రీ కారన్‌బాగ్ మల్లన్న స్వామి దేవస్థానం, హైదరాబాద్</div>
+          <div class="header-subtitle" lang="te">మాధవ నగర్, న్యూ మలక్‌పేట్, హైదరాబాద్ - 500059</div>
+        </div>
+        <div class="header-right">
+          <div class="header-right-row">
+            <div class="lang-toggle"><button type="button" class="lang-btn active" data-lang="en">EN</button><button type="button" class="lang-btn" data-lang="te">తెలుగు</button></div>
+            <div class="emblem-circle dark-bg"><img src="assets/images/emblem-crest.svg" alt="Devasthanam Seal"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-spacer"></div>
+  <nav class="navbar-wrap">
+    <div class="container nav-inner">
+      <div class="nav-mobile-bar"><span class="nav-mobile-label">🔱 Sri Mallanna Devasthanam</span><button type="button" class="nav-toggle-btn" aria-expanded="false">☰ Menu</button></div>
+      <ul class="nav-menu">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item has-dropdown"><a href="about.html" class="nav-link">History <span class="caret">▾</span></a><ul class="dropdown-menu"><li><a href="about.html#about">About Temple</a></li><li><a href="about.html#heritage">Karanbagh Garden Heritage</a></li><li><a href="about.html#traditions">Folk-Shaivite Traditions</a></li><li><a href="about.html#deities">Sacred Deities</a></li></ul></li>
+        <li class="nav-item has-dropdown"><a href="sevas.html" class="nav-link">Sevas &amp; Pujas <span class="caret">▾</span></a><ul class="dropdown-menu"><li><a href="sevas.html#daily">Daily Rituals</a></li><li><a href="sevas.html#monthly">Monthly Special Sevas</a></li><li><a href="sevas.html#festivals">Annual Festivals &amp; Jatara</a></li></ul></li>
+        <li class="nav-item"><a href="bookings.html" class="nav-link active">Bookings</a></li>
+        <li class="nav-item"><a href="timings.html" class="nav-link">Temple Timings</a></li>
+        <li class="nav-item"><a href="donations.html" class="nav-link">E-Hundi</a></li>
+        <li class="nav-item"><a href="notifications.html" class="nav-link">Notifications</a></li>
+        <li class="nav-item"><a href="committee.html" class="nav-link">Trust Board</a></li>
+        <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li class="nav-item"><a href="contact.html" class="nav-link">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Online Seva Request</h1>
+      <div class="page-te-title" lang="te">ఆన్‌లైన్ సేవా బుకింగ్</div>
+      <div class="breadcrumb"><a href="index.html">Home</a> <span>›</span> <span>Bookings</span></div>
+    </div>
+  </section>
+
+  <main class="page-content">
+    <div class="container">
+      <div class="notice-banner no-print">
+        <strong>Offline Booking Request Notice:</strong> This portal runs locally without a live payment gateway. Submitting the form generates a
+        printable reference slip saved in your browser and provides a one-click <strong>WhatsApp confirmation</strong> link to the Temple Seva Desk
+        (<strong>+91 9652775341</strong>). Dakshina / Seva fee is confirmed directly at the temple counter.
+      </div>
+
+      <div class="panel-card no-print">
+        <div class="panel-card-header">📝 Seva Reservation Form</div>
+        <div class="panel-card-body">
+          <form id="sevaBookingForm" class="form-grid">
+            <div class="form-group">
+              <label for="sevaType">Select Seva / Pooja *</label>
+              <select id="sevaType" class="form-control" required>
+                <option value="Sri Mallikarjuna Swamy Nityarchana (10 Jan - 7 Apr 2027 · Rs. 501)">Sri Mallikarjuna Swamy Nityarchana (10 Jan – 7 Apr 2027 · ₹501/-)</option>
+                <option value="Daily Abhishekam">Daily Abhishekam</option>
+                <option value="Mahanyasa Rudrabhishekam & Homam (Masa Shivaratri)">Mahanyasa Rudrabhishekam &amp; Homam (Masa Shivaratri)</option>
+                <option value="Mallanna Kalyanam">Mallanna Kalyanam</option>
+                <option value="Samuhika Sri Satyanarayana Swamy Vratam (Purnima)">Samuhika Sri Satyanarayana Swamy Vratam (Purnima)</option>
+                <option value="Sankashtahara Chaturthi Ganapathi Homam">Sankashtahara Chaturthi Ganapathi Homam</option>
+                <option value="Sri Venkateswara Swamy 7 Weeks Vratham">Sri Venkateswara Swamy 7 Weeks Vratham</option>
+                <option value="Vatuka Bhairava Sahasranama Archana">Vatuka Bhairava Sahasranama Archana</option>
+                <option value="Sri Chandi Homam (Chaturdashi)">Sri Chandi Homam (Chaturdashi)</option>
+                <option value="Special Archana & Ashtottaram">Special Archana &amp; Ashtottaram</option>
+                <option value="Vahana Puja">Vahana Puja</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="sevaDate">Preferred Date *</label>
+              <input type="date" id="sevaDate" class="form-control" required>
+            </div>
+
+            <div class="form-group">
+              <label for="sevaSlot">Preferred Slot *</label>
+              <select id="sevaSlot" class="form-control" required>
+                <option value="Morning (06:30 AM – 09:00 AM)">Morning (06:30 AM – 09:00 AM)</option>
+                <option value="Mid-Morning (09:30 AM – 12:00 PM)">Mid-Morning (09:30 AM – 12:00 PM)</option>
+                <option value="Evening (05:30 PM – 07:30 PM)">Evening (05:30 PM – 07:30 PM)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="devoteeCount">Number of Devotees *</label>
+              <input type="number" id="devoteeCount" class="form-control" min="1" max="25" value="2" required>
+            </div>
+
+            <div class="form-group">
+              <label for="devoteeName">Primary Devotee Name *</label>
+              <input type="text" id="devoteeName" class="form-control" placeholder="Full Name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="devoteePhone">Mobile / WhatsApp Number *</label>
+              <input type="tel" id="devoteePhone" class="form-control" placeholder="10-digit mobile number" pattern="[0-9+\-\s]{10,15}" required>
+            </div>
+
+            <div class="form-group">
+              <label for="devoteeGotram">Gotram (Optional)</label>
+              <input type="text" id="devoteeGotram" class="form-control" placeholder="e.g., Bharadwaja">
+            </div>
+
+            <div class="form-group">
+              <label for="devoteeNakshatra">Nakshatra / Rashi (Optional)</label>
+              <input type="text" id="devoteeNakshatra" class="form-control" placeholder="e.g., Rohini / Vrishabha">
+            </div>
+
+            <div class="form-group full" style="margin-top:6px;">
+              <button type="submit" class="btn btn-crimson">Generate Seva Request Slip</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div id="bookingReceiptOutput"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><div class="footer-main"><div class="footer-emblem-col"><div class="emblem-circle dark-bg"><img src="assets/images/emblem-crest.svg" alt="Temple Crest"></div></div><div class="footer-col"><h3>About Temple</h3><p>Sri Karanbagh Mallanna Swamy Devasthanam, Madhava Nagar, New Malakpet, Hyderabad – 500059.</p></div><div class="footer-col"><h3>Quick Links</h3><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="sevas.html">Sevas &amp; Pujas</a></li><li><a href="donations.html">E-Hundi</a></li><li><a href="timings.html">Timings</a></li><li><a href="contact.html">Contact Us</a></li></ul></div><div class="footer-col"><h3>Contact</h3><ul class="contact-list"><li>📞 <a href="tel:+919652775341">+91 9652775341</a></li><li>💬 <a href="https://wa.me/919652775341" target="_blank" rel="noopener">WhatsApp Seva Desk</a></li></ul></div></div></div>
+    <div class="footer-bottom"><div class="container">Copyright © 2027 <strong>Sri Karanbagh Mallanna Swamy Devasthanam</strong>. All Rights Reserved.</div></div>
+  </footer>
+  <div class="font-widget"><button type="button" class="font-widget-toggle">A</button><div class="font-widget-panel"><button type="button" data-font-action="dec">A-</button><button type="button" data-font-action="reset">A</button><button type="button" data-font-action="inc">A+</button></div></div>
+  <button type="button" class="back-to-top"><span>▲</span><span>TOP</span></button>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
