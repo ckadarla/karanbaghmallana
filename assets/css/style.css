@@ -1212,6 +1212,82 @@ body.lang-te .header-maroon-pill {
 }
 
 /* ============================================================================
+   DIVINE SEVA OFFERINGS SECTION (New Gallery Band)
+   ============================================================================ */
+.divine-offerings-section {
+  background: linear-gradient(180deg, #fff5dc 0%, #fef2d8 100%);
+  padding: 58px 0 62px;
+  border-top: 4px solid var(--crimson-ticker);
+}
+
+.divine-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.divine-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--cream-card);
+  border: 2.5px solid var(--gold-trim);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  text-decoration: none;
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.divine-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.divine-photo {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--purple-dark);
+}
+
+.divine-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 15%;
+  transition: transform 0.4s ease;
+}
+
+.divine-card:hover .divine-photo img {
+  transform: scale(1.06);
+}
+
+.divine-caption {
+  padding: 10px 12px;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--purple-title);
+  background: linear-gradient(180deg, #fffdf5 0%, #fce8ba 100%);
+  border-top: 1.5px solid var(--gold-trim);
+}
+
+@media (max-width: 1024px) {
+  .divine-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .divine-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .divine-offerings-section {
+    padding: 36px 0 42px;
+  }
+}
+
+/* ============================================================================
    DAILY TIMINGS & MONTHLY SEVAS OVERVIEW BAND
    ============================================================================ */
 .schedule-band {
